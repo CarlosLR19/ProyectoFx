@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.proyectomusicfx.controllers.UsuarioController">
+   <children>
+      <Pane prefHeight="769.0" prefWidth="1223.0" style="-fx-background-color: #7A9#B7C9C90BF;">
+         <children>
+            <TableView fx:id="TV1" layoutX="433.0" layoutY="111.0" prefHeight="194.0" prefWidth="754.0" style="-fx-background-color: #CAD9D9;">
+               <columns>
+                  <TableColumn fx:id="columnaId" prefWidth="90.6666259765625" text="ID" />
+                  <TableColumn fx:id="columnaTitulo" prefWidth="114.666748046875" text="Titulo" />
+                  <TableColumn fx:id="columnaArtista" prefWidth="79.99993896484375" text="Artista" />
+                  <TableColumn fx:id="columnaGenero" prefWidth="82.666748046875" text="Genero" />
+                  <TableColumn fx:id="columnaPrecio" prefWidth="73.33331298828125" text="Precio" />
+                  <TableColumn fx:id="columnaStock" prefWidth="98.0" text="Stock" />
+                  <TableColumn fx:id="columnaPortada" prefWidth="98.6666259765625" text="Portada" />
+                  <TableColumn fx:id="columnaEstatus" prefWidth="116.0" text="Estatus" />
+               </columns>
+            </TableView>
+            <Button fx:id="Salir" layoutX="1043.0" layoutY="36.0" mnemonicParsing="false" onAction="#salir" prefHeight="44.0" prefWidth="144.0" text="Salir">
+               <font>
+                  <Font name="Times New Roman Bold" size="21.0" />
+               </font>
+            </Button>
+            <Label layoutX="212.0" layoutY="22.0" prefHeight="36.0" prefWidth="683.0" text="USUARIO TIENDA DE CD'S" textAlignment="CENTER" textFill="#100303">
+               <font>
+                  <Font name="Bodoni MT Black Italic" size="30.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="imagePortada" fitHeight="216.0" fitWidth="200.0" layoutX="433.0" layoutY="372.0" pickOnBounds="true" preserveRatio="true" style="visibility: #3181321;" />
+            <Spinner fx:id="spinnerCantidad" layoutX="122.0" layoutY="142.0" prefHeight="36.0" prefWidth="166.0" style="-fx-background-color: #CAD9D9;" />
+            <Button fx:id="Vender" layoutX="140.0" layoutY="261.0" mnemonicParsing="false" onAction="#venderCD" prefHeight="44.0" prefWidth="144.0" style="-fx-background-color: #CAD9D9;" text="Vender">
+               <font>
+                  <Font name="Times New Roman Bold" size="21.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

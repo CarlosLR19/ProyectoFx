@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.proyectomusicfx.controllers.AdminController">
+   <children>
+      <Pane prefHeight="769.0" prefWidth="1223.0" style="-fx-background-color: #7A9#B7C9C90BF;">
+         <children>
+            <TableView fx:id="TV1" layoutX="433.0" layoutY="111.0" prefHeight="194.0" prefWidth="754.0" style="-fx-background-color: #CAD9D9;">
+              <columns>
+                <TableColumn fx:id="columnaId" prefWidth="90.6666259765625" text="ID" />
+                <TableColumn fx:id="columnaTitulo" prefWidth="114.666748046875" text="Titulo" />
+                  <TableColumn fx:id="columnaArtista" prefWidth="79.99993896484375" text="Artista" />
+                  <TableColumn fx:id="columnaGenero" prefWidth="82.666748046875" text="Genero" />
+                  <TableColumn fx:id="columnaPrecio" prefWidth="73.33331298828125" text="Precio" />
+                  <TableColumn fx:id="columnaStock" prefWidth="98.0" text="Stock" />
+                  <TableColumn fx:id="columnaPortada" prefWidth="98.6666259765625" text="Portada" />
+                  <TableColumn fx:id="columnaEstatus" prefWidth="116.0" text="Estatus" />
+              </columns>
+            </TableView>
+            <Label layoutX="50.0" layoutY="111.0" text="Titulo:">
+               <font>
+                  <Font name="Times New Roman Bold" size="19.0" />
+               </font>
+            </Label>
+            <Label layoutX="39.0" layoutY="170.0" text="Artista:">
+               <font>
+                  <Font name="Times New Roman Bold" size="19.0" />
+               </font>
+            </Label>
+            <Label layoutX="37.0" layoutY="235.0" text="Genero:">
+               <font>
+                  <Font name="Times New Roman Bold" size="19.0" />
+               </font>
+            </Label>
+            <Label layoutX="48.0" layoutY="295.0" text="Precio:">
+               <font>
+                  <Font name="Times New Roman Bold" size="19.0" />
+               </font>
+            </Label>
+            <Label layoutX="52.0" layoutY="355.0" text="Stock:">
+               <font>
+                  <Font name="Times New Roman Bold" size="19.0" />
+               </font>
+            </Label>
+            <Label layoutX="163.0" layoutY="410.0" prefHeight="25.0" prefWidth="81.0" text="Portada:">
+               <font>
+                  <Font name="Times New Roman Bold" size="19.0" />
+               </font>
+            </Label>
+            <TextField fx:id="tituloField" layoutX="115.0" layoutY="109.0" prefHeight="25.0" prefWidth="271.0" style="-fx-background-color: #CAD9D9;" />
+            <TextField fx:id="artistaField" layoutX="115.0" layoutY="168.0" prefHeight="25.0" prefWidth="271.0" style="-fx-background-color: #CAD9D9;" />
+            <TextField fx:id="generoField" layoutX="115.0" layoutY="233.0" prefHeight="25.0" prefWidth="271.0" style="-fx-background-color: #CAD9D9;" />
+            <TextField fx:id="precioField" layoutX="115.0" layoutY="293.0" prefHeight="25.0" prefWidth="271.0" style="-fx-background-color: #CAD9D9;" />
+            <TextField fx:id="stockField" layoutX="115.0" layoutY="353.0" prefHeight="25.0" prefWidth="271.0" style="-fx-background-color: #CAD9D9;" />
+            <Button layoutX="447.0" layoutY="398.0" mnemonicParsing="false" onAction="#addCD" prefHeight="44.0" prefWidth="144.0" text="Agregar">
+               <font>
+                  <Font name="Times New Roman Bold" size="21.0" />
+               </font>
+            </Button>
+            <Button layoutX="612.0" layoutY="398.0" mnemonicParsing="false" onAction="#removeCD" prefHeight="44.0" prefWidth="144.0" text="Eliminar">
+               <font>
+                  <Font name="Times New Roman Bold" size="21.0" />
+               </font>
+            </Button>
+            <Button layoutX="790.0" layoutY="398.0" mnemonicParsing="false" onAction="#guardarCambios" prefHeight="44.0" prefWidth="144.0" text="Guardar">
+               <font>
+                  <Font name="Times New Roman Bold" size="21.0" />
+               </font>
+            </Button>
+            <Button layoutX="1043.0" layoutY="36.0" mnemonicParsing="false" onAction="#salir" prefHeight="44.0" prefWidth="144.0" text="Salir">
+               <font>
+                  <Font name="Times New Roman Bold" size="21.0" />
+               </font>
+            </Button>
+            <Label layoutX="212.0" layoutY="22.0" prefHeight="36.0" prefWidth="683.0" text="ADMINISTRADOR TIENDA DE CD'S" textAlignment="CENTER" textFill="#100303">
+               <font>
+                  <Font name="Bodoni MT Black Italic" size="30.0" />
+               </font>
+            </Label>
+            <Button layoutX="251.0" layoutY="410.0" mnemonicParsing="false" onAction="#seleccionarImagen" text="AGREGAR">
+               <font>
+                  <Font name="Times New Roman Bold" size="12.0" />
+               </font>
+            </Button>
+            <Label layoutX="540.0" layoutY="502.0" prefHeight="36.0" prefWidth="683.0" text="Ó" textAlignment="CENTER" textFill="#100303">
+               <font>
+                  <Font name="Bodoni MT Black Italic" size="30.0" />
+               </font>
+            </Label>
+            <Button fx:id="JB2" layoutX="460.0" layoutY="569.0" mnemonicParsing="false" onAction="#openAdminUserEdit" prefHeight="78.0" prefWidth="188.0" text="USUARIOS">
+               <font>
+                  <Font name="Times New Roman Bold" size="21.0" />
+               </font>
+            </Button>
+         </children>
+      </Pane>
+      <ImageView fx:id="imagePortada" fitHeight="200.0" fitWidth="200.0" layoutX="71.0" layoutY="457.0" pickOnBounds="true" preserveRatio="true" style="visibility: #3181321;" />
+   </children>
+</AnchorPane>
